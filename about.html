@@ -27,6 +27,9 @@
   <meta name="twitter:description" content="A personal experiment with box breathing and Norwegian numbers that became a tool for quiet. Here is how it started.">
   <meta name="twitter:image" content="https://count2calm.com/assets/og-image.png">
   <title>How It Started | Count 2 Calm</title>
+<link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
     *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
@@ -36,16 +39,16 @@
     }
 
     :root {
-      --w88:   rgba(255,255,255,0.88);
-      --w80:   rgba(255,255,255,0.80);
-      --w65:   rgba(255,255,255,0.65);
+      --w88:   rgba(255,255,255,0.92);
+      --w80:   rgba(255,255,255,0.92);
+      --w65:   rgba(255,255,255,0.92);
       --w12:   rgba(255,255,255,0.12);
     }
 
     html, body { height: 100%; }
 
     body {
-      font-family: "Poppins", sans-serif;
+      font-family: 'Poppins','Poppins Fallback',sans-serif;
       background: transparent;
       min-height: 100vh;
       color: white;
@@ -61,7 +64,7 @@
       background: #0a6acb;
       border-bottom: 1px solid rgba(255,255,255,0.10); flex-shrink: 0;
     }
-    .nav-logo { font-family: 'Poppins', sans-serif; font-size: 1.4rem; font-weight: 600; color: white; text-decoration: none; letter-spacing: -0.02em; }
+    .nav-logo { font-family: 'Poppins','Poppins Fallback',sans-serif; font-size: 1.4rem; font-weight: 600; color: white; text-decoration: none; letter-spacing: -0.02em; }
     .nav-links { display: flex; gap: 0.15rem; list-style: none; }
     .nav-links a {
       font-size: 0.875rem; font-weight: 500; letter-spacing: 0.03em;
@@ -72,7 +75,7 @@
       white-space: nowrap; display: flex; align-items: center;
       text-shadow: 0 1px 3px rgba(0,0,0,0.3);
     }
-    .nav-links a:hover { color: white; border-color: rgba(255,255,255,0.65); background: rgba(255,255,255,0.12); }
+    .nav-links a:hover { color: white; border-color: rgba(255,255,255,0.65); background: rgba(255,255,255,0.08); }
     .nav-links a.active { background: white; color: #0a6acb; border-color: white; font-weight: 600; text-shadow: none; }
 
     /* PAGE — fills remaining height so content+footer fill the screen */
@@ -97,7 +100,7 @@
     }
 
     h1 {
-      font-family: 'Poppins', sans-serif;
+      font-family: 'Poppins','Poppins Fallback',sans-serif;
       font-size: clamp(1.6rem, 3.5vw, 2.2rem);
       font-weight: 600;
       line-height: 1.15;
@@ -234,6 +237,10 @@
   .nav-logo{font-size:0.88rem;}
   .nav-links a{font-size:0.68rem;padding:0.28rem 0.45rem;}
 }
+/* No one-word last lines: short lines split evenly, paragraphs avoid orphans */
+body{text-wrap:pretty;}
+h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,.faq-q,.mem-title,.mem-desc,.when-item-text strong,.when-item-text span,.phase-text span,.hack-body span{text-wrap:balance;}
+@media(max-width:340px){nav{padding:0.6rem 0.5rem;}.nav-logo{font-size:0.8rem;}.nav-links{gap:0;}.nav-links a{font-size:0.66rem;padding:0.28rem 0.35rem;}}
 </style>
   <script type="application/ld+json">
   {
@@ -252,7 +259,7 @@
     <ul class="nav-links">
       <li><a href="how-it-works.html">How it works</a></li>
       <li><a href="languages.html">Languages</a></li>
-      <li><a href="about.html" class="active">About</a></li>
+      <li><a href="about.html" class="active" aria-current="page">About</a></li>
     </ul>
   </nav>
 

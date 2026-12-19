@@ -50,3 +50,13 @@
        url('poppins-latin-600-normal.woff') format('woff');
   unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+2074, U+20AC, U+2122, U+2215, U+FEFF, U+FFFD;
 }
+
+/* Fallback sized to match Poppins, so text does not jump when the real font loads */
+@font-face {
+  font-family: 'Poppins Fallback';
+  src: local('Arial'), local('ArialMT'), local('Helvetica'), local('Liberation Sans');
+  size-adjust: 112.1%;
+  ascent-override: 93.75%;
+  descent-override: 31.25%;
+  line-gap-override: 0%;
+}

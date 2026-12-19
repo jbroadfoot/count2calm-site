@@ -24,15 +24,18 @@
   <!-- Twitter -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Languages | Count 2 Calm">
-  <meta name="twitter:description" content="Choose a language and breathe. Each language gives your mind just enough to hold onto during box breathing.">
+  <meta name="twitter:description" content="Choose a language and breathe. Each language gives your mind just enough to hold onto while you breathe.">
   <meta name="twitter:image" content="https://count2calm.com/assets/og-image.png">
 <title>Languages | Count 2 Calm</title>
+<link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 html{scroll-behavior:smooth}
 body{
-  font-family:'Poppins',sans-serif;
+  font-family:'Poppins','Poppins Fallback',sans-serif;
   background:#0a6acb;
   min-height:100vh;
   color:#fff;
@@ -41,10 +44,10 @@ body{
 
 /* ── NAV ── */
 nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem 2rem;flex-shrink:0;position:sticky;top:0;z-index:100;background:#0a6acb;border-bottom:1px solid rgba(255,255,255,0.15);}
-.nav-logo{font-family:'Poppins',sans-serif;font-size:1.4rem;font-weight:600;color:white;text-decoration:none;letter-spacing:-0.02em;white-space:nowrap;}
+.nav-logo{font-family:'Poppins','Poppins Fallback',sans-serif;font-size:1.4rem;font-weight:600;color:white;text-decoration:none;letter-spacing:-0.02em;white-space:nowrap;}
 .nav-links{display:flex;gap:0.15rem;list-style:none;}
 .nav-links a{font-size:0.875rem;font-weight:500;letter-spacing:0.03em;text-decoration:none;color:rgba(255,255,255,0.92);padding:0.45rem 1.05rem;border-radius:100px;border:1px solid transparent;transition:color 0.2s,background 0.2s,border-color 0.2s;min-height:44px;display:flex;align-items:center;text-shadow:0 1px 3px rgba(0,0,0,0.3);white-space:nowrap;}
-.nav-links a:hover{color:white;border-color:rgba(255,255,255,0.65);background:rgba(255,255,255,0.12);}
+.nav-links a:hover{color:white;border-color:rgba(255,255,255,0.65);background:rgba(255,255,255,0.08);}
 .nav-links a.active{background:white;color:#0a6acb;border-color:white;font-weight:600;text-shadow:none;}
 
 /* ── PAGE ── */
@@ -52,73 +55,73 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
 
 /* ── HERO ── */
 .hero{padding:2rem 0 1.75rem;text-align:center;}
-.hero h1{font-family:'Poppins',sans-serif;font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:600;color:#fff;letter-spacing:-0.02em;margin-bottom:0.55rem;line-height:1.2;}
-.hero p{font-size:1.125rem;font-weight:400;color:rgba(255,255,255,0.82);line-height:1.6;}
+.hero h1{font-family:'Poppins','Poppins Fallback',sans-serif;font-size:clamp(1.6rem,3.5vw,2.2rem);font-weight:600;color:#fff;letter-spacing:-0.02em;margin-bottom:0.55rem;line-height:1.2;}
+.hero p{font-size:1.125rem;font-weight:400;color:rgba(255,255,255,0.92);line-height:1.6;}
 
 /* ── FAVS HINT ── */
 .favs-hint{
-  background:rgba(255,255,255,0.08);border:1px dashed rgba(255,255,255,0.22);
+  background:rgba(255,255,255,0.05);border:1px dashed rgba(255,255,255,0.22);
   margin-bottom:1.5rem;padding:0.75rem 1.1rem;
   border-radius:14px;display:flex;align-items:center;gap:0.65rem;
 }
 .favs-hint-star{font-size:1rem;color:rgba(255,255,255,0.45);}
-.favs-hint-text{font-size:0.9rem;font-weight:400;color:rgba(255,255,255,0.88);}
+.favs-hint-text{font-size:0.9rem;font-weight:400;color:rgba(255,255,255,0.92);}
 
 /* ── FAVS ROW ── */
 .favs-section{display:none;}
 .favs-section.visible{display:block;padding-bottom:1rem;margin-bottom:0.75rem;border-bottom:1px solid rgba(255,255,255,0.25);}
-.sec-label{font-size:0.75rem;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.80);margin-bottom:0.75rem;}
+.sec-label{font-size:0.75rem;font-weight:600;letter-spacing:0.15em;text-transform:uppercase;color:rgba(255,255,255,0.92);margin-bottom:0.75rem;}
 
 /* ── CURATED HEADER ── */
 .curated-header{margin-bottom:1rem;}
-.curated-header h2{font-family:'Poppins',sans-serif;font-size:1.15rem;font-weight:600;color:#fff;margin-bottom:0.35rem;line-height:1.2;}
-.curated-header p{font-size:1rem;font-weight:400;color:rgba(255,255,255,0.88);line-height:1.6;max-width:560px;}
+.curated-header h2{font-family:'Poppins','Poppins Fallback',sans-serif;font-size:1.15rem;font-weight:600;color:#fff;margin-bottom:0.35rem;line-height:1.2;}
+.curated-header p{font-size:1rem;font-weight:400;color:rgba(255,255,255,0.92);line-height:1.6;max-width:560px;}
 
 /* ── LANGUAGE GRID ── */
 .lang-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;}
 .mem-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;}
 .mem-step{text-align:center;}
 .mem-icon{margin:0 auto 14px;display:flex;align-items:center;justify-content:center;}
-.mem-title{font-family:'Poppins',sans-serif;font-size:0.95rem;font-weight:600;color:white;margin:0 0 5px;line-height:1.3;}
-.mem-desc{font-family:'Poppins',sans-serif;font-size:0.875rem;font-weight:400;color:rgba(255,255,255,0.82);margin:0;line-height:1.5;}
+.mem-title{font-family:'Poppins','Poppins Fallback',sans-serif;font-size:0.95rem;font-weight:600;color:white;margin:0 0 5px;line-height:1.3;}
+.mem-desc{font-family:'Poppins','Poppins Fallback',sans-serif;font-size:0.875rem;font-weight:400;color:rgba(255,255,255,0.92);margin:0;line-height:1.5;}
 @media(max-width:540px){.mem-grid{grid-template-columns:repeat(2,1fr);gap:1.5rem;}}
 @media(max-width:600px){.lang-grid{grid-template-columns:repeat(2,1fr);gap:8px;}}
 @media(min-width:601px) and (max-width:800px){.lang-grid{grid-template-columns:repeat(3,1fr);}}
 
 .lang-card{
-  background:rgba(255,255,255,0.14);border:1.5px solid rgba(255,255,255,0.24);
+  background:rgba(255,255,255,0.07);border:1.5px solid rgba(255,255,255,0.35);
   border-radius:16px;cursor:pointer;
   transition:background 0.18s,border-color 0.18s,transform 0.12s;
   user-select:none;position:relative;overflow:hidden;
   display:flex;flex-direction:column;
 }
-.lang-card:hover{background:rgba(255,255,255,0.22);transform:translateY(-1px);}
-.lang-card.active{background:rgba(255,255,255,0.28);border-color:white;border-width:2px;}.lang-card.active .lc-name{color:white;}.lang-card.active .lc-native{color:rgba(255,255,255,0.82);}
+.lang-card:hover{border-color:rgba(255,255,255,0.75);transform:translateY(-1px);}
+.lang-card.active{border-color:white;border-width:2px;box-shadow:inset 0 0 0 1px white;}.lang-card.active .lc-name{color:white;}.lang-card.active .lc-native{color:#fff;}
 
 .lc-body{padding:0.85rem 0.8rem 0.75rem;flex:1;display:flex;flex-direction:column;gap:2px;}
 .lc-name{font-size:1rem;font-weight:600;color:#fff;line-height:1.2;}
-.lc-native{font-size:0.875rem;font-weight:400;color:rgba(255,255,255,0.82);margin-bottom:4px;}
+.lc-native{font-size:0.875rem;font-weight:400;color:#fff;margin-bottom:4px;}
 .lc-words{display:none;}
 
 .lc-star-zone{
   display:flex;align-items:center;justify-content:flex-end;gap:4px;
   padding:0.3rem 0.7rem 0.3rem;
   border-bottom:1px solid rgba(255,255,255,0.1);
-  background:rgba(255,255,255,0.04);min-height:30px;
+  background:transparent;min-height:30px;
   cursor:pointer;-webkit-tap-highlight-color:transparent;transition:background 0.15s;
 }
-.lc-star-zone:hover{background:rgba(255,255,255,0.12);}
-.lc-star-label{font-size:0.72rem;font-weight:500;color:rgba(255,255,255,0.38);letter-spacing:0.05em;transition:color 0.15s;}
-.lc-star-icon{font-size:0.85rem;color:rgba(255,255,255,0.38);transition:color 0.15s,transform 0.12s;line-height:1;}
-.lc-star-zone:hover .lc-star-label,.lc-star-zone:hover .lc-star-icon{color:rgba(255,255,255,0.85);}
+.lc-star-zone:hover{background:transparent;}
+.lc-star-label{font-size:0.75rem;font-weight:500;color:#fff;letter-spacing:0.05em;transition:color 0.15s;}
+.lc-star-icon{font-size:0.85rem;color:#fff;transition:color 0.15s,transform 0.12s;line-height:1;}
+.lc-star-zone:hover .lc-star-label,.lc-star-zone:hover .lc-star-icon{color:#fff;}
 .lc-star-zone.starred .lc-star-icon{color:#FFD700;}
-.lc-star-zone.starred .lc-star-label{color:rgba(255,255,255,0.55);}
+.lc-star-zone.starred .lc-star-label{color:rgba(255,255,255,0.92);}
 
 /* ── EXPANDED CARD ── */
 .exp-section{margin-top:1rem;display:none;scroll-margin-top:70px;}
 .exp-section.open{display:block;}
 .exp-card{
-  background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.28);
+  background:transparent;border:1px solid rgba(255,255,255,0.35);
   border-radius:20px;overflow:hidden;transition:opacity 0.18s ease;
   padding:0 1.4rem;
 }
@@ -128,34 +131,34 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
   padding:1.2rem 0 1rem;border-bottom:1px solid rgba(255,255,255,0.15);
   display:flex;align-items:flex-start;justify-content:space-between;gap:0.75rem;
 }
-.exp-lang-name{font-family:'Poppins',sans-serif;font-size:1.4rem;font-weight:600;color:#fff;line-height:1.1;margin-bottom:2px;}
-.exp-lang-native{font-size:0.95rem;color:rgba(255,255,255,0.75);font-weight:400;margin-bottom:5px;}
-.exp-origin{font-size:1rem;color:rgba(255,255,255,0.88);line-height:1.7;max-width:560px;font-weight:300;}
+.exp-lang-name{font-family:'Poppins','Poppins Fallback',sans-serif;font-size:1.4rem;font-weight:600;color:#fff;line-height:1.1;margin-bottom:2px;}
+.exp-lang-native{font-size:0.95rem;color:rgba(255,255,255,0.92);font-weight:400;margin-bottom:5px;}
+.exp-origin{font-size:1rem;color:rgba(255,255,255,0.92);line-height:1.7;max-width:560px;font-weight:300;}
 
 .exp-star-wrap{display:flex;flex-direction:column;align-items:center;gap:3px;flex-shrink:0;cursor:pointer;padding:4px;}
-.exp-star-btn{background:none;border:none;cursor:pointer;font-size:1.4rem;line-height:1;color:rgba(255,255,255,0.32);transition:color 0.2s,transform 0.15s;padding:0;}
-.exp-star-btn:hover{color:rgba(255,255,255,0.85);transform:scale(1.1);}
+.exp-star-btn{background:none;border:none;cursor:pointer;font-size:1.4rem;line-height:1;color:rgba(255,255,255,0.92);transition:color 0.2s,transform 0.15s;padding:0;}
+.exp-star-btn:hover{color:rgba(255,255,255,0.92);transform:scale(1.1);}
 .exp-star-btn.starred{color:#FFD700;}
-.exp-star-lbl{font-size:0.72rem;font-weight:500;color:rgba(255,255,255,0.38);letter-spacing:0.06em;text-transform:uppercase;}
+.exp-star-lbl{font-size:0.72rem;font-weight:500;color:rgba(255,255,255,0.92);letter-spacing:0.06em;text-transform:uppercase;}
 
 /* Words */
 .exp-words{padding:1rem 0 0.9rem;border-bottom:1px solid rgba(255,255,255,0.15);}
-.exp-sec-lbl{font-size:0.72rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.75);margin-bottom:0.75rem;}
-.sec-heading{font-size:0.875rem;font-weight:600;color:rgba(255,255,255,0.88);margin-bottom:0.75rem;letter-spacing:0.01em;}
+.exp-sec-lbl{font-size:0.72rem;font-weight:600;letter-spacing:0.16em;text-transform:uppercase;color:rgba(255,255,255,0.92);margin-bottom:0.75rem;}
+.sec-heading{font-size:0.875rem;font-weight:600;color:rgba(255,255,255,0.92);margin-bottom:0.75rem;letter-spacing:0.01em;}
 .word-list{display:grid;grid-template-columns:repeat(3,1fr);gap:7px;}
 @media(max-width:500px){.word-list{grid-template-columns:repeat(2,1fr);}}
 .word-item{
-  background:rgba(255,255,255,0.12);border:1px solid rgba(255,255,255,0.18);
+  background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.30);
   border-radius:12px;padding:0.6rem 0.75rem;display:flex;align-items:center;gap:8px;
 }
 .wi-num{
   width:22px;height:22px;border-radius:50%;
-  background:rgba(255,255,255,0.22);color:#fff;
+  background:transparent;border:1px solid rgba(255,255,255,0.6);color:#fff;
   font-size:0.72rem;font-weight:700;
   display:flex;align-items:center;justify-content:center;flex-shrink:0;
 }
 .wi-word{font-size:1.05rem;font-weight:600;color:#fff;line-height:1.2;}
-.wi-phon{font-size:0.875rem;color:rgba(255,255,255,0.82);font-weight:400;margin-top:2px;}
+.wi-phon{font-size:0.875rem;color:rgba(255,255,255,0.92);font-weight:400;margin-top:2px;}
 
 /* ── ORB ZONE ── */
 .orb-zone{
@@ -164,10 +167,10 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
   border-bottom:1px solid rgba(255,255,255,0.15);
 }
 .count-row{display:flex;align-items:center;gap:7px;}
-.count-toggle{display:flex;background:rgba(255,255,255,0.10);border:1.5px solid rgba(255,255,255,0.25);border-radius:999px;padding:3px;gap:2px;}
-.cbtn{font-family:'Poppins',sans-serif;font-weight:500;font-size:0.82rem;color:rgba(255,255,255,0.60);background:transparent;border:none;border-radius:999px;padding:0.38rem 1.1rem;cursor:pointer;letter-spacing:0.05em;transition:all 0.2s;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-width:52px;}
-.cbtn:hover{color:white;}
-.cbtn.sel{background:#fff;color:#0a6acb;font-weight:600;}
+.count-toggle{display:flex;background:rgba(255,255,255,0.03);border:1.5px solid rgba(255,255,255,0.35);border-radius:999px;padding:3px;gap:2px;}
+.cbtn,.pbtn{font-family:'Poppins','Poppins Fallback',sans-serif;font-weight:500;font-size:0.82rem;color:#fff;background:transparent;border:none;border-radius:999px;padding:0.38rem 1.1rem;cursor:pointer;letter-spacing:0.05em;transition:all 0.2s;touch-action:manipulation;-webkit-tap-highlight-color:transparent;min-width:52px;}
+.cbtn:hover,.pbtn:hover{color:white;}
+.cbtn.sel,.pbtn.sel{background:#fff;color:#0a6acb;font-weight:600;}
 
 .orb-wrap:focus-visible{outline:3px solid rgba(255,255,255,0.8);outline-offset:8px;border-radius:50%;}
 .orb-wrap{
@@ -186,17 +189,17 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
   border:1.5px solid rgba(255,255,255,0.55);pointer-events:none;
 }
 .orb-text{
-  position:absolute;z-index:4;display:flex;flex-direction:column;
+  position:absolute;z-index:4;text-shadow:0 1px 3px rgba(0,0,40,0.28);display:flex;flex-direction:column;
   align-items:center;text-align:center;width:100%;pointer-events:none;
 }
 .t-idle-wrap{display:flex;flex-direction:column;align-items:center;gap:0.35rem;}
 .t-idle{font-size:1.1rem;font-weight:400;color:#fff;letter-spacing:0.06em;}
-.t-tap-hint{font-size:0.875rem;font-weight:500;color:rgba(255,255,255,0.82);letter-spacing:0.1em;}
+.t-tap-hint{font-size:0.875rem;font-weight:500;color:rgba(255,255,255,0.92);letter-spacing:0.1em;}
 .t-phase{font-size:0.85rem;font-weight:600;color:white;letter-spacing:0.14em;text-transform:uppercase;}
 .t-word{font-size:1.75rem;font-weight:600;color:#fff;line-height:1.2;}
 .t-phon{font-size:0.95rem;color:white;margin-top:4px;font-weight:400;}
 .t-num{font-size:0.8rem;font-weight:500;color:#fff;margin-top:3px;letter-spacing:0.05em;}
-.t-lang{font-size:0.72rem;font-weight:400;color:rgba(255,255,255,0.5);margin-top:8px;letter-spacing:0.08em;text-transform:uppercase;}
+.t-lang{font-size:0.72rem;font-weight:400;color:rgba(255,255,255,0.92);margin-top:8px;letter-spacing:0.08em;text-transform:uppercase;}
 #countText{display:none;flex-direction:column;align-items:center;gap:2px;}
 
 /* ── SIMILAR ── */
@@ -204,13 +207,13 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
 .similar-zone.visible{display:block;}
 .sim-row{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;}
 .sim-card{
-  background:rgba(255,255,255,0.09);border:1px solid rgba(255,255,255,0.18);
+  background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.30);
   border-radius:12px;padding:0.7rem 0.75rem;cursor:pointer;
   transition:background 0.15s,transform 0.12s;
 }
-.sim-card:hover{background:rgba(255,255,255,0.18);transform:translateY(-1px);}
+.sim-card:hover{border-color:rgba(255,255,255,0.75);transform:translateY(-1px);}
 .sim-name{font-size:0.9rem;font-weight:400;color:#fff;}
-.sim-native{font-size:0.875rem;color:rgba(255,255,255,0.82);margin-bottom:2px;}
+.sim-native{font-size:0.875rem;color:rgba(255,255,255,0.92);margin-bottom:2px;}
 .sim-words{display:none;}
 
 /* ── TIPS ── */
@@ -237,27 +240,27 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
 .more-section{margin-top:2.5rem;padding-top:2rem;border-top:1px solid rgba(255,255,255,0.15);}
 .more-header{margin-bottom:1rem;}
 .more-header h3{font-size:1.15rem;font-weight:600;color:white;margin-bottom:0.2rem;}
-.more-header p{font-size:1rem;font-weight:400;color:rgba(255,255,255,0.88);}
+.more-header p{font-size:1rem;font-weight:400;color:rgba(255,255,255,0.92);}
 .pills{display:flex;flex-wrap:wrap;gap:7px;margin-bottom:1.5rem;}
 .pill{
-  background:rgba(255,255,255,0.15);border:1.5px solid rgba(255,255,255,0.50);
+  background:rgba(255,255,255,0.06);border:1.5px solid rgba(255,255,255,0.50);
   border-radius:100px;padding:0.45rem 1.15rem;
   font-size:1rem;font-weight:400;color:white;
-  cursor:pointer;transition:all 0.15s;font-family:'Poppins',sans-serif;
+  cursor:pointer;transition:all 0.15s;font-family:'Poppins','Poppins Fallback',sans-serif;
   min-height:40px;display:flex;align-items:center;
 }
-.pill:hover{background:rgba(255,255,255,0.22);color:#fff;border-color:rgba(255,255,255,0.5);}
+.pill:hover{background:rgba(255,255,255,0.06);color:#fff;border-color:rgba(255,255,255,0.5);}
 
 /* Search */
 .search-wrap{position:relative;max-width:340px;}
 .search-wrap input{
-  width:100%;background:rgba(255,255,255,0.11);border:1px solid rgba(255,255,255,0.26);
+  width:100%;background:rgba(255,255,255,0.05);border:1px solid rgba(255,255,255,0.26);
   border-radius:100px;padding:0.65rem 1.1rem 0.65rem 2.6rem;
-  color:#fff;font-size:0.9rem;font-weight:400;outline:none;font-family:'Poppins',sans-serif;
+  color:#fff;font-size:0.9rem;font-weight:400;outline:none;font-family:'Poppins','Poppins Fallback',sans-serif;
   transition:border-color 0.2s,background 0.2s;
 }
-.search-wrap input:focus{border-color:rgba(255,255,255,0.55);background:rgba(255,255,255,0.18);}
-.search-wrap input::placeholder{color:rgba(255,255,255,0.42);}
+.search-wrap input:focus{border-color:rgba(255,255,255,0.85);background:rgba(255,255,255,0.07);}
+.search-wrap input::placeholder{color:rgba(255,255,255,0.92);}
 .search-icon{position:absolute;left:0.9rem;top:50%;transform:translateY(-50%);opacity:0.45;pointer-events:none;}
 .search-results{
   position:absolute;bottom:calc(100% + 8px);left:0;right:0;
@@ -274,16 +277,16 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
 .search-result-item:last-child{border-bottom:none;}
 .search-result-item:hover{background:rgba(255,255,255,0.08);}
 .sri-name{font-size:0.95rem;font-weight:600;color:#fff;}
-.sri-native{font-size:0.8rem;color:rgba(255,255,255,0.55);}
-.search-no-result{margin-top:0.75rem;font-size:0.82rem;color:rgba(255,255,255,0.45);display:none;font-style:italic;}
+.sri-native{font-size:0.8rem;color:rgba(255,255,255,0.92);}
+.search-no-result{margin-top:0.75rem;font-size:0.82rem;color:rgba(255,255,255,0.92);display:none;font-style:italic;}
 
 /* ── FOOTER ── */
 footer{border-top:1px solid rgba(255,255,255,0.12);padding:1.8rem 3rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;}
-.footer-tagline{font-size:0.875rem;font-weight:400;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.80);}
+.footer-tagline{font-size:0.875rem;font-weight:400;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.92);}
 .footer-right{display:flex;align-items:center;gap:1.5rem;}
-.footer-right a{font-size:0.875rem;color:rgba(255,255,255,0.80);text-decoration:none;transition:color 0.2s;}
+.footer-right a{font-size:0.875rem;color:rgba(255,255,255,0.92);text-decoration:none;transition:color 0.2s;}
 .footer-right a:hover{color:white;}
-.footer-copy{font-size:0.875rem;color:rgba(255,255,255,0.65);}
+.footer-copy{font-size:0.875rem;color:rgba(255,255,255,0.92);}
 
 /* Reduced motion — respects OS accessibility setting */
 @media (prefers-reduced-motion: reduce) {
@@ -309,6 +312,12 @@ footer{border-top:1px solid rgba(255,255,255,0.12);padding:1.8rem 3rem;display:f
   .nav-logo{font-size:0.88rem;}
   .nav-links a{font-size:0.68rem;padding:0.28rem 0.45rem;}
 }
+@media(max-width:560px){#langStateText{min-height:calc(3.05em + 1.25rem);}}
+/* No one-word last lines: short lines split evenly, paragraphs avoid orphans */
+.nb{display:inline-block;}
+body{text-wrap:pretty;}
+h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,.faq-q,.mem-title,.mem-desc,.when-item-text strong,.when-item-text span,.phase-text span,.hack-body span{text-wrap:balance;}
+@media(max-width:340px){nav{padding:0.6rem 0.5rem;}.nav-logo{font-size:0.8rem;}.nav-links{gap:0;}.nav-links a{font-size:0.66rem;padding:0.28rem 0.35rem;}}
 </style>
 </head>
 <body>
@@ -317,7 +326,7 @@ footer{border-top:1px solid rgba(255,255,255,0.12);padding:1.8rem 3rem;display:f
   <a class="nav-logo" href="index.html">Count 2 Calm</a>
   <ul class="nav-links">
     <li><a href="how-it-works.html">How it works</a></li>
-    <li><a href="languages.html" class="active">Languages</a></li>
+    <li><a href="languages.html" class="active" aria-current="page">Languages</a></li>
     <li><a href="about.html">About</a></li>
   </ul>
 </nav>
@@ -327,7 +336,7 @@ footer{border-top:1px solid rgba(255,255,255,0.12);padding:1.8rem 3rem;display:f
   <div class="hero">
     <h1>Breathe in a new language</h1>
     <p>Choose a language. Find your rhythm.</p>
-    <p style="font-size:1.125rem;color:rgba(255,255,255,0.82);margin-top:0.35rem;">Tap one to try.</p>
+    <p style="font-size:1.125rem;color:rgba(255,255,255,0.92);margin-top:0.35rem;">Tap one to try.</p>
   </div>
 
   <div class="favs-section" id="favs-section">
@@ -362,7 +371,7 @@ footer{border-top:1px solid rgba(255,255,255,0.12);padding:1.8rem 3rem;display:f
       </div>
 
       <div class="orb-zone">
-        <div class="orb-wrap" id="orb-wrap">
+        <div class="orb-wrap" id="orb-wrap" role="button" aria-label="Breathe. Tap to begin or pause.">
           <div class="orb-tap-overlay" id="orb-tap"></div>
           <div class="inner-orb" id="inner-orb" style="width:157px;height:157px;"></div>
           <div class="orb-text">
@@ -386,9 +395,15 @@ footer{border-top:1px solid rgba(255,255,255,0.12);padding:1.8rem 3rem;display:f
           </svg>
         </div>
 
-        <div id="langStateText" style="text-align:center;padding:1rem 1rem 0.25rem;font-size:0.95rem;font-weight:400;color:rgba(255,255,255,0.78);">Tap the orb and breathe with the words.</div>
-        <div style="display:flex;justify-content:center;margin-top:1rem;padding-bottom:0.5rem;">
-          <div class="count-toggle">
+        <div id="langStateText" style="text-align:center;padding:1rem 1rem 0.25rem;font-size:0.95rem;font-weight:400;color:rgba(255,255,255,0.92);">Tap the orb and breathe with the words.</div>
+        <div style="display:flex;justify-content:center;margin-top:1rem;">
+          <div class="count-toggle" role="group" aria-label="Breathing pattern">
+            <button class="pbtn sel" id="patBox" aria-pressed="true" onclick="selPattern('box')">Box</button>
+            <button class="pbtn" id="patLong" aria-pressed="false" onclick="selPattern('long')">Long exhale</button>
+          </div>
+        </div>
+        <div id="paceRow" style="display:flex;justify-content:center;margin-top:0.6rem;padding-bottom:0.5rem;">
+          <div class="count-toggle" role="group" aria-label="Pace">
             <button class="cbtn" onclick="selCount(this,3)">3s</button>
             <button class="cbtn sel" onclick="selCount(this,4)">4s</button>
             <button class="cbtn" onclick="selCount(this,5)">5s</button>
@@ -405,72 +420,6 @@ footer{border-top:1px solid rgba(255,255,255,0.12);padding:1.8rem 3rem;display:f
     </div>
   </div>
 
-
-
-  <div id="mem-flow-section" style="display:block;margin:2rem 0 0;padding:2.5rem 0 2rem;border-top:1px solid rgba(255,255,255,0.22);">
-
-    <p style="font-family:'Poppins',sans-serif;font-size:1.15rem;font-weight:600;color:white;text-align:left;margin:0 0 2rem;">How to learn the words</p>
-
-    <div class="mem-grid">
-
-      <div class="mem-step">
-        <div class="mem-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
-        <p class="mem-title">Pronunciation</p>
-        <p class="mem-desc">Read the guide under each word</p>
-      </div>
-
-      <div class="mem-step">
-        <div class="mem-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg></div>
-        <p class="mem-title">Say it out loud</p>
-        <p class="mem-desc">Hear how the words sound</p>
-      </div>
-
-      <div class="mem-step">
-        <div class="mem-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
-        <p class="mem-title">Make a connection</p>
-        <p class="mem-desc">Use a sound, rhyme, or image</p>
-      </div>
-
-      <div class="mem-step">
-        <div class="mem-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
-        <p class="mem-title">Practice</p>
-        <p class="mem-desc">Repeat a few times slowly</p>
-      </div>
-
-    </div>
-  </div>
-
-  <div class="more-section">
-    <div class="more-header">
-      <h3>More to explore</h3>
-      <p>Tap any language to try it. More on the way.</p>
-    </div>
-    <div class="pills" id="more-pills"></div>
-    <div class="search-wrap">
-      <svg class="search-icon" width="14" height="14" viewBox="0 0 16 16" fill="none">
-        <circle cx="6.5" cy="6.5" r="4.5" stroke="white" stroke-width="1.5"/>
-        <line x1="10" y1="10" x2="14" y2="14" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
-      </svg>
-      <input type="text" id="search-input" placeholder="Search by language or country…" autocomplete="off"
-        oninput="handleSearch(this.value)" onfocus="handleSearch(this.value)"/>
-      <div class="search-results" id="search-results"></div>
-    </div>
-    <div class="search-no-result" id="search-no-result">We don't have that language yet — more are on the way.</div>
-  </div>
-
-</div>
-
-</main>
-
-<footer>
-  <div class="footer-right">
-    
-      <a href="https://docs.google.com/forms/d/e/1FAIpQLScY1_GPv4JdL39nQ1znE_37sAYoED8TFMMrX4BvBFA9Uye3vg/viewform" target="_blank" rel="noopener">Did this help?</a>
-      <a href="disclaimer.html">Disclaimer</a>
-      <a href="faq.html">FAQ</a>
-    <span class="footer-copy">&copy; 2026 Count 2 Calm</span>
-  </div>
-</footer>
 
 <script>
 // ── DATA — grid ordered: familiar first, interesting second ───────────────────
@@ -658,7 +607,14 @@ const ALL = {};
 FEATURED.forEach(l => ALL[l.key] = l);
 MORE.forEach(l => { if (!ALL[l.key]) ALL[l.key] = l; });
 
-let favorites = JSON.parse(localStorage.getItem('c2c_favs') || '[]');
+function loadFavs() {
+  try { const v = JSON.parse(localStorage.getItem('c2c_favs') || '[]'); return Array.isArray(v) ? v : []; }
+  catch (e) { return []; }
+}
+function saveFavs() {
+  try { localStorage.setItem('c2c_favs', JSON.stringify(favorites)); } catch (e) {}
+}
+let favorites = loadFavs();
 let activeKey = null;
 let activeCount = 4;
 let orbRunning = false;
@@ -666,7 +622,20 @@ let orbAcc = 0, orbT0 = null, orbRaf = null;
 let idleRaf = null, idleT = null;
 
 const ORB_MIN = 176, ORB_MAX = 252;
-const PHASES = [{n:'INHALE',d:4000},{n:'HOLD',d:4000},{n:'EXHALE',d:4000},{n:'HOLD',d:4000}];
+// Box: in, hold, out, hold at the chosen pace. Long exhale: in for 4, out for 6, no holds.
+let pattern = 'box';
+function buildPhases() {
+  if (pattern === 'long') return [{n:'INHALE',d:4000},{n:'EXHALE',d:6000}];
+  return ['INHALE','HOLD','EXHALE','HOLD'].map(n => ({n:n, d:activeCount*1000}));
+}
+function idleText() {
+  return pattern === 'long' ? 'Breathe in for 4. Out for 6. Tap the orb to begin.' : 'Tap the orb and breathe with the words.';
+}
+// Lines break between sentences, never mid-phrase
+function showIdle() {
+  langStateEl.innerHTML = pattern === 'long' ? '<span class="nb">Breathe in for 4. Out for 6.</span> <span class="nb">Tap the orb to begin.</span>' : idleText();
+}
+let PHASES = buildPhases();
 let cycleMs = PHASES.reduce((s,p)=>s+p.d,0);
 function ease(t){return t<0.5?2*t*t:-1+(4-2*t)*t;}
 
@@ -687,7 +656,6 @@ const R_LANG=96, CX_LANG=100, CY_LANG=100;
 function init() {
   renderMainGrid();
   renderFavState();
-  renderMorePills();
   const startKey = favorites.length > 0
     ? favorites[Math.floor(Math.random() * favorites.length)]
     : FEATURED[Math.floor(Math.random() * FEATURED.length)].key;
@@ -810,7 +778,7 @@ function renderSimilar(L) {
 function toggleStar(key) {
   const idx = favorites.indexOf(key);
   if (idx === -1) favorites.push(key); else favorites.splice(idx, 1);
-  localStorage.setItem('c2c_favs', JSON.stringify(favorites));
+  saveFavs();
   renderFavState();
   renderMainGrid();
   setTimeout(() => {
@@ -839,7 +807,7 @@ function updateExpStar() {
 // ── COUNT ─────────────────────────────────────────────────────────────────────
 function selCount(btn, n) {
   activeCount = n;
-  PHASES.forEach(p => p.d = n * 1000);
+  PHASES = buildPhases();
   cycleMs = PHASES.reduce((s,p)=>s+p.d,0);
   document.querySelectorAll('.cbtn').forEach(b => b.classList.remove('sel'));
   btn.classList.add('sel');
@@ -849,6 +817,46 @@ function selCount(btn, n) {
     orbRaf = requestAnimationFrame(orbTick);
   }
 }
+
+function selPattern(p) {
+  pattern = p;
+  PHASES = buildPhases();
+  cycleMs = PHASES.reduce((s,ph)=>s+ph.d,0);
+  [['box','patBox'],['long','patLong']].forEach(([k,id]) => {
+    const b = document.getElementById(id);
+    b.classList.toggle('sel', k === p);
+    b.setAttribute('aria-pressed', k === p ? 'true' : 'false');
+  });
+  // Pace only applies to box; keep its space so nothing below moves
+  document.getElementById('paceRow').style.visibility = p === 'long' ? 'hidden' : 'visible';
+  if (orbRunning) {
+    if (orbRaf) { cancelAnimationFrame(orbRaf); orbRaf = null; }
+    orbAcc = 0; orbT0 = null;
+    orbRaf = requestAnimationFrame(orbTick);
+  } else {
+    // Paused or idle: return to the ready state for the new pattern
+    stopOrb();
+  }
+}
+
+// Keep the screen awake during a session
+let wakeLock = null, wantAwake = false;
+async function keepAwake() {
+  wantAwake = true;
+  try {
+    if ('wakeLock' in navigator && !wakeLock) {
+      const lock = await navigator.wakeLock.request('screen');
+      // A pause may have happened while the request was pending
+      if (!wantAwake) { lock.release().catch(() => {}); return; }
+      wakeLock = lock;
+      wakeLock.addEventListener('release', () => { wakeLock = null; });
+    }
+  } catch (e) {}
+}
+function letSleep() { wantAwake = false; if (wakeLock) { wakeLock.release().catch(() => {}); wakeLock = null; } }
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'visible' && orbRunning) keepAwake();
+});
 
 // ── ORB ───────────────────────────────────────────────────────────────────────
 function setOrb(px) {
@@ -884,7 +892,8 @@ function orbTick(ts) {
   }
   const raw = (pos - ps) / PHASES[pi].d;
   const prog = ease(raw);
-  const beat = Math.min(Math.floor(raw * activeCount), activeCount - 1);
+  const beats = PHASES[pi].d / 1000;
+  const beat = Math.min(Math.floor(raw * beats), beats - 1);
   const L = ALL[activeKey];
   const w = L && L.words[beat] ? L.words[beat] : ['', ''];
 
@@ -921,6 +930,7 @@ function startOrb() {
   langStateEl.textContent = 'Breathing. Tap to pause.';
   orbAcc = 0; orbT0 = null;
   orbRaf = requestAnimationFrame(orbTick);
+  keepAwake();
 }
 
 function stopOrb() {
@@ -929,7 +939,8 @@ function stopOrb() {
   orbRaf = null; orbAcc = 0; orbT0 = null;
   if (idleWrapEl) idleWrapEl.style.display = 'flex';
   if (countTextEl) countTextEl.style.display = 'none';
-  langStateEl.textContent = 'Tap the orb and breathe with the words.';
+  showIdle();
+  letSleep();
   if (dotEl) dotEl.setAttribute('opacity','0');
   if (haloEl) haloEl.setAttribute('opacity','0');
   startIdle();
@@ -940,6 +951,7 @@ function pauseOrb() {
   orbT0 = null; orbRunning = false;
   if (orbRaf) cancelAnimationFrame(orbRaf);
   langStateEl.textContent = 'Tap to begin again.';
+  letSleep();
 }
 
 // Keyboard accessibility for languages orb
@@ -963,6 +975,7 @@ document.getElementById('orb-tap').addEventListener('click', () => {
     orbRunning = true;
     orbRaf = requestAnimationFrame(orbTick);
     langStateEl.textContent = 'Breathing. Tap to pause.';
+    keepAwake();
   } else {
     startOrb();
   }
@@ -1016,5 +1029,72 @@ document.addEventListener('click', e => {
 
 init();
 </script>
+
+  <div id="mem-flow-section" style="display:block;margin:2rem 0 0;padding:2.5rem 0 2rem;border-top:1px solid rgba(255,255,255,0.22);">
+
+    <p style="font-family:'Poppins','Poppins Fallback',sans-serif;font-size:1.15rem;font-weight:600;color:white;text-align:left;margin:0 0 2rem;">How to learn the words</p>
+
+    <div class="mem-grid">
+
+      <div class="mem-step">
+        <div class="mem-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg></div>
+        <p class="mem-title">Pronunciation</p>
+        <p class="mem-desc">Read the guide under each word</p>
+      </div>
+
+      <div class="mem-step">
+        <div class="mem-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg></div>
+        <p class="mem-title">Say it out loud</p>
+        <p class="mem-desc">Hear how the words sound</p>
+      </div>
+
+      <div class="mem-step">
+        <div class="mem-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg></div>
+        <p class="mem-title">Make a connection</p>
+        <p class="mem-desc">Use a sound, rhyme, or image</p>
+      </div>
+
+      <div class="mem-step">
+        <div class="mem-icon"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><polyline points="17 1 21 5 17 9"/><path d="M3 11V9a4 4 0 0 1 4-4h14"/><polyline points="7 23 3 19 7 15"/><path d="M21 13v2a4 4 0 0 1-4 4H3"/></svg></div>
+        <p class="mem-title">Practice</p>
+        <p class="mem-desc">Repeat a few times slowly</p>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="more-section">
+    <div class="more-header">
+      <h3>More to explore</h3>
+      <p>Tap any language to try it. More on the way.</p>
+    </div>
+    <div class="pills" id="more-pills"></div>
+    <script>renderMorePills();</script>
+    <div class="search-wrap">
+      <svg class="search-icon" width="14" height="14" viewBox="0 0 16 16" fill="none">
+        <circle cx="6.5" cy="6.5" r="4.5" stroke="white" stroke-width="1.5"/>
+        <line x1="10" y1="10" x2="14" y2="14" stroke="white" stroke-width="1.5" stroke-linecap="round"/>
+      </svg>
+      <input type="text" id="search-input" placeholder="Search by language or country…" autocomplete="off"
+        oninput="handleSearch(this.value)" onfocus="handleSearch(this.value)"/>
+      <div class="search-results" id="search-results"></div>
+    </div>
+    <div class="search-no-result" id="search-no-result">We don't have that language yet. More are on the way.</div>
+  </div>
+
+</div>
+
+</main>
+
+<footer>
+  <div class="footer-right">
+    
+      <a href="https://docs.google.com/forms/d/e/1FAIpQLScY1_GPv4JdL39nQ1znE_37sAYoED8TFMMrX4BvBFA9Uye3vg/viewform" target="_blank" rel="noopener">Did this help?</a>
+      <a href="disclaimer.html">Disclaimer</a>
+      <a href="faq.html">FAQ</a>
+    <span class="footer-copy">&copy; 2026 Count 2 Calm</span>
+  </div>
+</footer>
+
 </body>
 </html>

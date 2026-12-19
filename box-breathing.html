@@ -25,6 +25,9 @@
 <meta name="twitter:description" content="Box breathing calms the body in minutes. But if your mind keeps racing, counting in a new language adds the missing piece.">
 <meta name="twitter:image" content="https://count2calm.com/assets/og-image.png">
 <title>Box Breathing: What It Is and How to Do It | Count 2 Calm</title>
+<link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 
 <script type="application/ld+json">
@@ -74,20 +77,20 @@
   :root {
     --ink:      #1a2e2a;
     --ink-mid:  #2d4a44;
-    --ink-soft: #5a7a74;
+    --ink-soft: #4d6c66;
     --rule:     #cde4df;
     --bg:       #f4faf8;
     --surface:  #ffffff;
-    --w88: rgba(255,255,255,0.88);
-    --w80: rgba(255,255,255,0.80);
-    --w65: rgba(255,255,255,0.65);
+    --w88: rgba(255,255,255,0.92);
+    --w80: rgba(255,255,255,0.92);
+    --w65: rgba(255,255,255,0.92);
     --w12: rgba(255,255,255,0.12);
   }
 
   html { scroll-behavior: smooth; }
 
   body {
-    font-family: "Poppins", sans-serif;
+    font-family: 'Poppins','Poppins Fallback',sans-serif;
     font-weight: 300;
     background: var(--bg);
     color: var(--ink);
@@ -107,7 +110,7 @@
     flex-shrink: 0;
   }
   .nav-logo {
-    font-family: "Poppins", sans-serif;
+    font-family: 'Poppins','Poppins Fallback',sans-serif;
     font-size: 1.4rem;
     font-weight: 600;
     letter-spacing: -0.02em;
@@ -125,7 +128,7 @@
     white-space: nowrap; display: flex; align-items: center;
     text-shadow: 0 1px 3px rgba(0,0,0,0.3);
   }
-  .nav-links a:hover { color: white; border-color: rgba(255,255,255,0.65); background: rgba(255,255,255,0.12); }
+  .nav-links a:hover { color: white; border-color: rgba(255,255,255,0.65); background: rgba(255,255,255,0.08); }
 
   /* PAGE TITLE */
   .page-title {
@@ -135,7 +138,7 @@
     border-bottom: 1px solid var(--rule);
   }
   .page-title h1 {
-    font-family: "Poppins", sans-serif;
+    font-family: 'Poppins','Poppins Fallback',sans-serif;
     font-size: clamp(1.6rem, 3.5vw, 2.2rem);
     font-weight: 600;
     color: var(--ink);
@@ -171,7 +174,7 @@
   }
 
   h2 {
-    font-family: "Poppins", sans-serif;
+    font-family: 'Poppins','Poppins Fallback',sans-serif;
     font-size: 1.2rem;
     font-weight: 600;
     color: var(--ink);
@@ -289,7 +292,7 @@
     display: inline-block;
     background: white;
     color: #0a6acb;
-    font-family: "Poppins", sans-serif;
+    font-family: 'Poppins','Poppins Fallback',sans-serif;
     font-weight: 600;
     font-size: 1rem;
     padding: 0.75rem 2rem;
@@ -353,6 +356,10 @@
   @media (prefers-reduced-motion: reduce) {
     * { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
   }
+/* No one-word last lines: short lines split evenly, paragraphs avoid orphans */
+body{text-wrap:pretty;}
+h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,.faq-q,.mem-title,.mem-desc,.when-item-text strong,.when-item-text span,.phase-text span,.hack-body span{text-wrap:balance;}
+@media(max-width:340px){nav{padding:0.6rem 0.5rem;}.nav-logo{font-size:0.8rem;}.nav-links{gap:0;}.nav-links a{font-size:0.66rem;padding:0.28rem 0.35rem;}}
 </style>
 </head>
 <body>
@@ -366,10 +373,10 @@
   </ul>
 </nav>
 
-<div class="page-title">
+<header class="page-title">
   <h1>Box breathing: what it is and how to do it</h1>
   <p>And what to try when it calms your body but not your mind.</p>
-</div>
+</header>
 
 <main>
 

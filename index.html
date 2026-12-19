@@ -27,6 +27,9 @@
   <meta name="twitter:description" content="Breathe in rhythm. Count in a new language. A simple, free tool to quiet your mind anywhere.">
   <meta name="twitter:image" content="https://count2calm.com/assets/og-image.png">
 <title>Count 2 Calm</title>
+<link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -36,7 +39,7 @@ html{
 }
 html,body{height:100%}
 body{
-  font-family:'Poppins',sans-serif;
+  font-family:'Poppins','Poppins Fallback',sans-serif;
   min-height:100vh;color:#fff;
   display:flex;flex-direction:column;
   touch-action:manipulation;
@@ -44,23 +47,23 @@ body{
 }
 
 nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem 2rem;flex-shrink:0;position:sticky;top:0;z-index:100;background:#0a6acb;border-bottom:1px solid rgba(255,255,255,0.10);}
-.nav-logo{font-family:'Poppins',sans-serif;font-size:1.4rem;font-weight:600;color:white;text-decoration:none;letter-spacing:-0.02em;white-space:nowrap;}
+.nav-logo{font-family:'Poppins','Poppins Fallback',sans-serif;font-size:1.4rem;font-weight:600;color:white;text-decoration:none;letter-spacing:-0.02em;white-space:nowrap;}
 .nav-links{display:flex;gap:0.15rem;list-style:none;}
 .nav-links a{font-size:0.875rem;font-weight:500;letter-spacing:0.03em;text-decoration:none;color:rgba(255,255,255,0.92);padding:0.45rem 1.05rem;border-radius:100px;border:1px solid transparent;transition:color 0.2s,background 0.2s,border-color 0.2s;min-height:44px;display:flex;align-items:center;text-shadow:0 1px 3px rgba(0,0,0,0.3);white-space:nowrap;}
-.nav-links a:hover{color:white;border-color:rgba(255,255,255,0.65);background:rgba(255,255,255,0.12);}
+.nav-links a:hover{color:white;border-color:rgba(255,255,255,0.65);background:rgba(255,255,255,0.08);}
 .nav-links a.active{background:white;color:#0a6acb;border-color:white;font-weight:600;text-shadow:none;}
 
 .hero{text-align:center;padding:3.5rem 2rem 0;flex-shrink:0}
-.hero h1{font-family:'Poppins',sans-serif;font-weight:600;font-size:clamp(1.6rem,3.5vw,2.2rem);line-height:1.15;margin-bottom:1rem;letter-spacing:-0.02em}
-.hero p{font-weight:400;font-size:1.125rem;color:rgba(255,255,255,0.88);margin-bottom:0.5rem}
-.hero p:last-of-type{font-weight:300;font-size:0.95rem;color:rgba(255,255,255,0.65);margin-bottom:0;}
+.hero h1{font-family:'Poppins','Poppins Fallback',sans-serif;font-weight:600;font-size:clamp(1.6rem,3.5vw,2.2rem);line-height:1.15;margin-bottom:1rem;letter-spacing:-0.02em}
+.hero p{font-weight:400;font-size:1.125rem;color:rgba(255,255,255,0.92);margin-bottom:0.5rem}
+.hero p:last-of-type{font-weight:300;font-size:0.95rem;color:rgba(255,255,255,0.92);margin-bottom:0;}
 
 .pill-rows{display:flex;flex-direction:column;align-items:center;gap:0.45rem;margin-top:2rem;margin-bottom:0;padding:0 1rem;flex-shrink:0}
 .pill-row{display:flex;gap:0.4rem;flex-wrap:wrap;justify-content:center}
 .pill{
-  font-size:0.8rem;font-weight:500;padding:0.35rem 1rem;border-radius:999px;
+  font-family:inherit;font-size:0.8rem;font-weight:500;padding:0.35rem 1rem;border-radius:999px;
   border:1.5px solid rgba(255,255,255,0.35);
-  background:rgba(255,255,255,0.1);color:#fff;
+  background:rgba(255,255,255,0.06);color:#fff;
   cursor:pointer;transition:all 0.2s;
   touch-action:manipulation;
   -webkit-tap-highlight-color:transparent;
@@ -105,31 +108,32 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
 
 .orb-text{
   position:absolute;z-index:4;
+  text-shadow:0 1px 3px rgba(0,0,40,0.28);
   display:flex;flex-direction:column;align-items:center;
   text-align:center;width:100%;
   pointer-events:none;
 }
 .t-idle-wrap{display:flex;flex-direction:column;align-items:center;gap:0.35rem}
 .t-idle{font-size:1rem;font-weight:400;color:#fff;letter-spacing:0.06em}
-.t-tap-hint{font-size:0.75rem;font-weight:400;color:rgba(255,255,255,0.6);letter-spacing:0.1em}
+.t-tap-hint{font-size:0.75rem;font-weight:400;color:rgba(255,255,255,0.92);letter-spacing:0.1em}
 .t-phase{font-size:0.8rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#fff;margin-bottom:5px}
 .t-word{font-size:1.75rem;font-weight:500;color:#fff;line-height:1}
 .t-phon{font-size:0.85rem;font-weight:400;color:#fff;margin-top:5px}
 .t-num{font-size:0.8rem;font-weight:500;color:#fff;margin-top:3px;letter-spacing:0.05em}
-.t-lang{font-size:0.72rem;font-weight:400;color:rgba(255,255,255,0.5);margin-top:8px;letter-spacing:0.08em;text-transform:uppercase}
+.t-lang{font-size:0.72rem;font-weight:400;color:rgba(255,255,255,0.92);margin-top:8px;letter-spacing:0.08em;text-transform:uppercase}
 
 
 .pace-toggle{
   display:flex;
-  background:rgba(255,255,255,0.1);
-  border:1.5px solid rgba(255,255,255,0.25);
+  background:rgba(255,255,255,0.05);
+  border:1.5px solid rgba(255,255,255,0.35);
   border-radius:999px;
   padding:3px;
   gap:2px;
 }
 .pace-opt{
-  font-family:'Poppins',sans-serif;font-weight:500;
-  font-size:0.82rem;color:rgba(255,255,255,0.6);
+  font-family:'Poppins','Poppins Fallback',sans-serif;font-weight:500;
+  font-size:0.82rem;color:#fff;
   background:transparent;border:none;
   border-radius:999px;
   padding:0.38rem 1.4rem;
@@ -150,7 +154,7 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
   padding:0.5rem 2rem 0.5rem;
   font-size:0.8rem;
   font-weight:300;
-  color:rgba(255,255,255,0.75);
+  color:rgba(255,255,255,0.92);
   line-height:1.8;
   flex-shrink:0;
 }
@@ -162,13 +166,13 @@ footer{
   display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem;
   flex-shrink:0;
 }
-.footer-tagline{font-size:0.875rem;font-weight:400;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.80);}
+.footer-tagline{font-size:0.875rem;font-weight:400;letter-spacing:0.12em;text-transform:uppercase;color:rgba(255,255,255,0.92);}
 .footer-right{display:flex;align-items:center;gap:1.5rem;}
-.footer-right a{font-size:0.875rem;color:rgba(255,255,255,0.80);text-decoration:none;transition:color 0.2s;}
+.footer-right a{font-size:0.875rem;color:rgba(255,255,255,0.92);text-decoration:none;transition:color 0.2s;}
 .footer-right a:hover{color:white;}
-.footer-copy{font-size:0.875rem;color:rgba(255,255,255,0.65);}
+.footer-copy{font-size:0.875rem;color:rgba(255,255,255,0.92);}
 @media(max-width:480px){.orb-wrap{width:240px;height:240px;}.t-word{font-size:1.6rem;}}
-@media(min-height:800px){.orb-stage{max-height:540px;}}
+@media(min-height:800px){.orb-stage{max-height:630px;}}
 
 @media(max-width:480px){
   nav{padding:0.9rem 1rem;}
@@ -198,6 +202,13 @@ footer{
 @media(prefers-reduced-motion:reduce){
   .inner-orb.idle-pulse{animation:none;}
 }
+@media(max-width:560px){#orbStateText{min-height:calc(3.05em + 1.25rem);}}
+/* No one-word last lines: short lines split evenly, paragraphs avoid orphans */
+.nb{display:inline-block;}
+body{text-wrap:pretty;}
+h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,.faq-q,.mem-title,.mem-desc,.when-item-text strong,.when-item-text span,.phase-text span,.hack-body span{text-wrap:balance;}
+@media(max-width:360px){.pill{padding:0.32rem 0.6rem;font-size:0.76rem;}.pill-row{gap:0.28rem;}}
+@media(max-width:340px){nav{padding:0.6rem 0.5rem;}.nav-logo{font-size:0.8rem;}.nav-links{gap:0;}.nav-links a{font-size:0.66rem;padding:0.28rem 0.35rem;}}
 </style>
   <script type="application/ld+json">
   {
@@ -209,7 +220,7 @@ footer{
     "applicationCategory": "HealthApplication",
     "operatingSystem": "Any",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-    "featureList": ["Box breathing", "Multilingual counting", "Stress reduction", "Mindfulness practice"],
+    "featureList": ["Box breathing", "Long exhale breathing", "Multilingual counting", "Stress reduction", "Mindfulness practice"],
     "publisher": { "@type": "Organization", "name": "Count 2 Calm", "url": "https://count2calm.com" }
   }
   </script>
@@ -247,8 +258,8 @@ footer{
 <main style="flex:1;display:flex;flex-direction:column;">
 <div class="hero">
   <h1>Count your way to calm.</h1>
-  <p>Breathe in rhythm. Count in a new language.</p>
-  <p>Breathing calms the body. Counting stops racing thoughts.</p>
+  <p><span class="nb">Breathe in rhythm.</span> <span class="nb">Count in a new language.</span></p>
+  <p><span class="nb">Breathing calms the body.</span> <span class="nb">Counting quiets racing thoughts.</span></p>
 </div>
 
 <div class="pill-rows">
@@ -266,7 +277,7 @@ footer{
 </div>
 
 <div class="orb-stage">
-  <div class="orb-wrap" id="orbWrap" role="button" aria-label="Breathing exercise orb — tap to begin">
+  <div class="orb-wrap" id="orbWrap" role="button" aria-label="Breathe. Tap to begin or pause.">
 
     <div class="orb-tap-overlay" id="orbTap"></div>
 
@@ -299,9 +310,13 @@ footer{
 
   </div>
 
-  <div style="text-align:center;padding:1rem 2rem 0.25rem;font-size:0.95rem;font-weight:400;color:rgba(255,255,255,0.80);" id="orbStateText">Tap the orb and breathe with the words.</div>
-  <div style="display:flex;justify-content:center;padding:0.5rem 0 0.6rem;margin-top:1rem;">
-    <div class="pace-toggle">
+  <div style="text-align:center;padding:1rem 2rem 0.25rem;font-size:0.95rem;font-weight:400;color:rgba(255,255,255,0.92);" id="orbStateText">Tap the orb and breathe with the words.</div>
+  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.6rem;padding:0.5rem 1rem 0.6rem;margin-top:1rem;">
+    <div class="pace-toggle" role="group" aria-label="Breathing pattern">
+      <button class="pace-opt active" id="patBox" aria-pressed="true">Box</button>
+      <button class="pace-opt" id="patLong" aria-pressed="false">Long exhale</button>
+    </div>
+    <div id="paceRow" class="pace-toggle" role="group" aria-label="Pace">
       <button class="pace-opt" id="pace3" aria-pressed="false">3s</button>
       <button class="pace-opt active" id="pace4" aria-pressed="true">4s</button>
       <button class="pace-opt" id="pace5" aria-pressed="false">5s</button>
@@ -334,7 +349,16 @@ const LANGUAGES={
   mandarin: [['yī','ee',1],['èr','ar',2],['sān','sahn',3],['sì','suh',4],['wǔ','woo',5],['liù','lee-oh',6]],
   norwegian:[['én','ehn',1],['to','too',2],['tre','tray',3],['fire','fee-reh',4],['fem','fehm',5],['seks','sehks',6]],
 };
-const PHASES=[{n:'INHALE',d:4000},{n:'HOLD',d:4000},{n:'EXHALE',d:4000},{n:'HOLD',d:4000}];
+// Box: in, hold, out, hold at the chosen pace. Long exhale: in for 4, out for 6, no holds.
+let pattern='box',pace=4;
+function buildPhases(){
+  if(pattern==='long')return[{n:'INHALE',d:4000},{n:'EXHALE',d:6000}];
+  return['INHALE','HOLD','EXHALE','HOLD'].map(n=>({n:n,d:pace*1000}));
+}
+let PHASES=buildPhases();
+function idleText(){return pattern==='long'?'Breathe in for 4. Out for 6. Tap the orb to begin.':'Tap the orb and breathe with the words.';}
+// Lines break between sentences, never mid-phrase
+function showIdle(){orbStateText.innerHTML=pattern==='long'?'<span class="nb">Breathe in for 4. Out for 6.</span> <span class="nb">Tap the orb to begin.</span>':idleText();}
 function getCycle(){return PHASES.reduce((s,p)=>s+p.d,0);}
 const RING_R=120,CX=125,CY=125;
 const ORB_MIN=176,ORB_MAX=252;
@@ -393,13 +417,13 @@ function tick(ts){
   const pos=(acc+(ts-t0))%cycleMs;
   let ps=0,pi=0;
   for(let i=0;i<PHASES.length;i++){if(pos<ps+PHASES[i].d){pi=i;break;}ps+=PHASES[i].d;}
-  const beatsPerPhase=PHASES[0].d/1000;
+  const beatsPerPhase=PHASES[pi].d/1000;
   const raw=(pos-ps)/PHASES[pi].d;
   const prog=ease(raw);
   const beat=Math.min(Math.floor(raw*beatsPerPhase),beatsPerPhase-1);
   const phase=PHASES[pi].n;
   const entry=LANGUAGES[currentLang];
-  const safeEntry=entry&&entry[beat]?entry[beat]:entry[0]||['—','',''];
+  const safeEntry=entry&&entry[beat]?entry[beat]:entry[0]||['','',''];
   const[word,phon,num]=safeEntry;
 
   phaseEl.textContent=phase;
@@ -416,19 +440,56 @@ function tick(ts){
   raf=requestAnimationFrame(tick);
 }
 
+function restartCycle(){
+  if(!running||paused)return;
+  if(raf){cancelAnimationFrame(raf);raf=null;}
+  acc=0;t0=null;lastTs=0;
+  raf=requestAnimationFrame(tick);
+}
+
+function setPattern(p){
+  pattern=p;PHASES=buildPhases();cycleMs=getCycle();
+  [['box','patBox'],['long','patLong']].forEach(([k,id])=>{
+    const btn=document.getElementById(id);
+    btn.classList.toggle('active',k===p);
+    btn.setAttribute('aria-pressed',k===p?'true':'false');
+  });
+  // Pace only applies to box; keep its space so nothing below moves
+  document.getElementById('paceRow').style.visibility=p==='long'?'hidden':'visible';
+  if(running&&paused)resetToIdle();
+  else if(!running)showIdle();
+  restartCycle();
+}
+
 function setPace(s){
-  PHASES.forEach(p=>p.d=s*1000);
+  pace=s;PHASES=buildPhases();
   cycleMs=getCycle();
   [3,4,5,6].forEach(n=>{
     const btn=document.getElementById('pace'+n);
     btn.classList.toggle('active',n===s);
     btn.setAttribute('aria-pressed',n===s?'true':'false');
   });
-  if(!running||paused)return;
-  if(raf){cancelAnimationFrame(raf);raf=null;}
-  acc=0;t0=null;lastTs=0;
-  raf=requestAnimationFrame(tick);
+  restartCycle();
 }
+
+// Keep the screen awake during a session
+let wakeLock=null,wantAwake=false;
+async function keepAwake(){
+  wantAwake=true;
+  try{
+    if('wakeLock' in navigator&&!wakeLock){
+      const lock=await navigator.wakeLock.request('screen');
+      // A pause may have happened while the request was pending
+      if(!wantAwake){lock.release().catch(()=>{});return;}
+      wakeLock=lock;
+      wakeLock.addEventListener('release',()=>{wakeLock=null;});
+    }
+  }catch(e){}
+}
+function letSleep(){wantAwake=false;if(wakeLock){wakeLock.release().catch(()=>{});wakeLock=null;}}
+document.addEventListener('visibilitychange',()=>{
+  if(document.visibilityState==='visible'&&running&&!paused)keepAwake();
+});
 
 const prefersReducedMotion=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 function startIdle(){
@@ -447,6 +508,7 @@ function start(){
   orbStateText.textContent='Breathing. Tap to pause.';
   acc=0;t0=null;
   raf=requestAnimationFrame(tick);
+  keepAwake();
 }
 
 function togglePause(){
@@ -454,13 +516,28 @@ function togglePause(){
     paused=false;acc=0;t0=null;
     orbStateText.textContent='Breathing. Tap to pause.';
     raf=requestAnimationFrame(tick);
+    keepAwake();
   }else{
     paused=true;
     if(t0)acc+=(lastTs-t0);
     t0=null;
     if(raf)cancelAnimationFrame(raf);
     orbStateText.textContent='Tap to begin again.';
+    letSleep();
   }
+}
+
+function resetToIdle(){
+  running=false;paused=false;
+  if(raf)cancelAnimationFrame(raf);raf=null;
+  stopIdle();
+  acc=0;t0=null;lastTs=0;
+  hideDot();
+  idleWrap.style.display='flex';
+  countText.style.display='none';
+  showIdle();
+  letSleep();
+  startIdle();
 }
 
 function handleAction(){
@@ -478,6 +555,8 @@ orbWrap.addEventListener('keydown',e=>{
 [3,4,5,6].forEach(n=>{
   document.getElementById('pace'+n).addEventListener('click',()=>setPace(n));
 });
+document.getElementById('patBox').addEventListener('click',()=>setPattern('box'));
+document.getElementById('patLong').addEventListener('click',()=>setPattern('long'));
 
 // Init pills — set active state and language labels, reset orb on change
 document.querySelectorAll('.pill').forEach(btn=>{
@@ -497,16 +576,7 @@ document.querySelectorAll('.pill').forEach(btn=>{
     langEl.textContent=name;
     langIdleEl.textContent=name;
     // Reset orb to idle on language change
-    if(running){
-      running=false;paused=false;
-      if(raf)cancelAnimationFrame(raf);raf=null;
-      stopIdle();
-      acc=0;t0=null;lastTs=0;
-      idleWrap.style.display='flex';
-      countText.style.display='none';
-      orbStateText.textContent='Tap the orb and breathe with the words.';
-      startIdle();
-    }
+    if(running)resetToIdle();
   });
 });
 

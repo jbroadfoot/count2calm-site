@@ -199,7 +199,7 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
 .t-word{font-size:1.75rem;font-weight:600;color:#fff;line-height:1.2;}
 .t-phon{font-size:0.95rem;color:white;margin-top:4px;font-weight:400;}
 .t-num{font-size:0.8rem;font-weight:500;color:#fff;margin-top:3px;letter-spacing:0.05em;}
-.t-lang{font-size:0.72rem;font-weight:400;color:rgba(255,255,255,0.92);margin-top:8px;letter-spacing:0.08em;text-transform:uppercase;}
+.t-lang{font-size:0.875rem;font-weight:400;color:rgba(255,255,255,0.92);margin-top:8px;letter-spacing:0.08em;text-transform:uppercase;}
 #countText{display:none;flex-direction:column;align-items:center;gap:2px;}
 
 /* ── SIMILAR ── */
@@ -315,6 +315,7 @@ footer{border-top:1px solid rgba(255,255,255,0.12);padding:1.8rem 3rem;display:f
 @media(max-width:560px){#langStateText{min-height:calc(3.05em + 1.25rem);}}
 /* No one-word last lines: short lines split evenly, paragraphs avoid orphans */
 .nb{display:inline-block;}
+@media(max-width:480px){.cbtn,.pbtn{min-height:40px;padding-top:0;padding-bottom:0;}}
 body{text-wrap:pretty;}
 h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,.faq-q,.mem-title,.mem-desc,.when-item-text strong,.when-item-text span,.phase-text span,.hack-body span{text-wrap:balance;}
 @media(max-width:340px){nav{padding:0.6rem 0.5rem;}.nav-logo{font-size:0.8rem;}.nav-links{gap:0;}.nav-links a{font-size:0.66rem;padding:0.28rem 0.35rem;}}
@@ -323,7 +324,7 @@ h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,
 <body>
 
 <nav>
-  <a class="nav-logo" href="index.html">Count 2 Calm</a>
+  <a class="nav-logo" href="index.html">Count&nbsp;2&nbsp;Calm</a>
   <ul class="nav-links">
     <li><a href="how-it-works.html">How it works</a></li>
     <li><a href="languages.html" class="active" aria-current="page">Languages</a></li>
@@ -348,7 +349,127 @@ h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,
     <p>12 languages chosen for short, open words and natural rhythm.</p>
   </div>
 
-  <div class="lang-grid" id="main-grid"></div>
+  <div class="lang-grid" id="main-grid"><div class="lang-card" id="card-main-spanish">
+    <div class="lc-star-zone" onclick="event.stopPropagation();toggleStar('spanish')">
+      <span class="lc-star-label">Save</span>
+      <span class="lc-star-icon">☆</span>
+    </div>
+    <div class="lc-body" onclick="openLang('spanish')">
+      <div class="lc-name">Spanish</div>
+      <div class="lc-native">Español</div>
+      <div class="lc-words">uno · dos · tres</div>
+    </div>
+  </div><div class="lang-card" id="card-main-italian">
+    <div class="lc-star-zone" onclick="event.stopPropagation();toggleStar('italian')">
+      <span class="lc-star-label">Save</span>
+      <span class="lc-star-icon">☆</span>
+    </div>
+    <div class="lc-body" onclick="openLang('italian')">
+      <div class="lc-name">Italian</div>
+      <div class="lc-native">Italiano</div>
+      <div class="lc-words">uno · due · tre</div>
+    </div>
+  </div><div class="lang-card" id="card-main-portuguese">
+    <div class="lc-star-zone" onclick="event.stopPropagation();toggleStar('portuguese')">
+      <span class="lc-star-label">Save</span>
+      <span class="lc-star-icon">☆</span>
+    </div>
+    <div class="lc-body" onclick="openLang('portuguese')">
+      <div class="lc-name">Portuguese</div>
+      <div class="lc-native">Português</div>
+      <div class="lc-words">um · dois · três</div>
+    </div>
+  </div><div class="lang-card" id="card-main-hindi">
+    <div class="lc-star-zone" onclick="event.stopPropagation();toggleStar('hindi')">
+      <span class="lc-star-label">Save</span>
+      <span class="lc-star-icon">☆</span>
+    </div>
+    <div class="lc-body" onclick="openLang('hindi')">
+      <div class="lc-name">Hindi</div>
+      <div class="lc-native">हिन्दी</div>
+      <div class="lc-words">ek · do · teen</div>
+    </div>
+  </div><div class="lang-card" id="card-main-japanese">
+    <div class="lc-star-zone" onclick="event.stopPropagation();toggleStar('japanese')">
+      <span class="lc-star-label">Save</span>
+      <span class="lc-star-icon">☆</span>
+    </div>
+    <div class="lc-body" onclick="openLang('japanese')">
+      <div class="lc-name">Japanese</div>
+      <div class="lc-native">日本語</div>
+      <div class="lc-words">ichi · ni · san</div>
+    </div>
+  </div><div class="lang-card" id="card-main-norwegian">
+    <div class="lc-star-zone" onclick="event.stopPropagation();toggleStar('norwegian')">
+      <span class="lc-star-label">Save</span>
+      <span class="lc-star-icon">☆</span>
+    </div>
+    <div class="lc-body" onclick="openLang('norwegian')">
+      <div class="lc-name">Norwegian</div>
+      <div class="lc-native">Norsk</div>
+      <div class="lc-words">én · to · tre</div>
+    </div>
+  </div><div class="lang-card" id="card-main-hawaiian">
+    <div class="lc-star-zone" onclick="event.stopPropagation();toggleStar('hawaiian')">
+      <span class="lc-star-label">Save</span>
+      <span class="lc-star-icon">☆</span>
+    </div>
+    <div class="lc-body" onclick="openLang('hawaiian')">
+      <div class="lc-name">Hawaiian</div>
+      <div class="lc-native">ʻŌlelo Hawaiʻi</div>
+      <div class="lc-words">ʻekahi · ʻelua · ʻekolu</div>
+    </div>
+  </div><div class="lang-card" id="card-main-maori">
+    <div class="lc-star-zone" onclick="event.stopPropagation();toggleStar('maori')">
+      <span class="lc-star-label">Save</span>
+      <span class="lc-star-icon">☆</span>
+    </div>
+    <div class="lc-body" onclick="openLang('maori')">
+      <div class="lc-name">Māori</div>
+      <div class="lc-native">Te Reo Māori</div>
+      <div class="lc-words">tahi · rua · toru</div>
+    </div>
+  </div><div class="lang-card" id="card-main-lakota">
+    <div class="lc-star-zone" onclick="event.stopPropagation();toggleStar('lakota')">
+      <span class="lc-star-label">Save</span>
+      <span class="lc-star-icon">☆</span>
+    </div>
+    <div class="lc-body" onclick="openLang('lakota')">
+      <div class="lc-name">Lakota</div>
+      <div class="lc-native">Lakȟótiyapi</div>
+      <div class="lc-words">wanží · núŋpa · yámni</div>
+    </div>
+  </div><div class="lang-card" id="card-main-mandarin">
+    <div class="lc-star-zone" onclick="event.stopPropagation();toggleStar('mandarin')">
+      <span class="lc-star-label">Save</span>
+      <span class="lc-star-icon">☆</span>
+    </div>
+    <div class="lc-body" onclick="openLang('mandarin')">
+      <div class="lc-name">Mandarin</div>
+      <div class="lc-native">普通话</div>
+      <div class="lc-words">yī · èr · sān</div>
+    </div>
+  </div><div class="lang-card" id="card-main-thai">
+    <div class="lc-star-zone" onclick="event.stopPropagation();toggleStar('thai')">
+      <span class="lc-star-label">Save</span>
+      <span class="lc-star-icon">☆</span>
+    </div>
+    <div class="lc-body" onclick="openLang('thai')">
+      <div class="lc-name">Thai</div>
+      <div class="lc-native">ภาษาไทย</div>
+      <div class="lc-words">neung · song · sam</div>
+    </div>
+  </div><div class="lang-card" id="card-main-french">
+    <div class="lc-star-zone" onclick="event.stopPropagation();toggleStar('french')">
+      <span class="lc-star-label">Save</span>
+      <span class="lc-star-icon">☆</span>
+    </div>
+    <div class="lc-body" onclick="openLang('french')">
+      <div class="lc-name">French</div>
+      <div class="lc-native">Français</div>
+      <div class="lc-words">un · deux · trois</div>
+    </div>
+  </div></div>
 
   <div class="exp-section" id="exp-section">
     <div class="exp-card" id="exp-card">
@@ -827,7 +948,7 @@ function selPattern(p) {
     b.classList.toggle('sel', k === p);
     b.setAttribute('aria-pressed', k === p ? 'true' : 'false');
   });
-  // Pace only applies to box; keep its space so nothing below moves
+  // Pace only applies to box; the row keeps its space so nothing on screen shifts
   document.getElementById('paceRow').style.visibility = p === 'long' ? 'hidden' : 'visible';
   if (orbRunning) {
     if (orbRaf) { cancelAnimationFrame(orbRaf); orbRaf = null; }
@@ -1028,6 +1149,8 @@ document.addEventListener('click', e => {
 });
 
 init();
+// A link with ?pattern=long opens straight into long exhale
+if (new URLSearchParams(location.search).get('pattern') === 'long') selPattern('long');
 </script>
 
   <div id="mem-flow-section" style="display:block;margin:2rem 0 0;padding:2.5rem 0 2rem;border-top:1px solid rgba(255,255,255,0.22);">
@@ -1068,7 +1191,7 @@ init();
       <h3>More to explore</h3>
       <p>Tap any language to try it. More on the way.</p>
     </div>
-    <div class="pills" id="more-pills"></div>
+    <div class="pills" id="more-pills"><span class="pill" onclick="openLang('greek')">Greek</span><span class="pill" onclick="openLang('swahili')">Swahili</span><span class="pill" onclick="openLang('finnish')">Finnish</span><span class="pill" onclick="openLang('german')">German</span><span class="pill" onclick="openLang('swedish')">Swedish</span><span class="pill" onclick="openLang('danish')">Danish</span><span class="pill" onclick="openLang('icelandic')">Icelandic</span><span class="pill" onclick="openLang('turkish')">Turkish</span><span class="pill" onclick="openLang('arabic')">Arabic</span><span class="pill" onclick="openLang('russian')">Russian</span><span class="pill" onclick="openLang('dutch')">Dutch</span><span class="pill" onclick="openLang('english')">English</span><span class="pill" onclick="openLang('zulu')">Zulu</span><span class="pill" onclick="openLang('tagalog')">Tagalog</span><span class="pill" onclick="openLang('cantonese')">Cantonese</span><span class="pill" onclick="openLang('welsh')">Welsh</span><span class="pill" onclick="openLang('polish')">Polish</span><span class="pill" onclick="openLang('korean')">Korean</span><span class="pill" onclick="openLang('vietnamese')">Vietnamese</span><span class="pill" onclick="openLang('persian')">Persian (Farsi)</span><span class="pill" onclick="openLang('bengali')">Bengali</span><span class="pill" onclick="openLang('indonesian')">Indonesian</span><span class="pill" onclick="openLang('punjabi')">Punjabi</span><span class="pill" onclick="openLang('yoruba')">Yoruba</span><span class="pill" onclick="openLang('amharic')">Amharic</span><span class="pill" onclick="openLang('ukrainian')">Ukrainian</span><span class="pill" onclick="openLang('hebrew')">Hebrew</span><span class="pill" onclick="openLang('tibetan')">Tibetan</span></div>
     <script>renderMorePills();</script>
     <div class="search-wrap">
       <svg class="search-icon" width="14" height="14" viewBox="0 0 16 16" fill="none">
@@ -1090,9 +1213,10 @@ init();
   <div class="footer-right">
     
       <a href="https://docs.google.com/forms/d/e/1FAIpQLScY1_GPv4JdL39nQ1znE_37sAYoED8TFMMrX4BvBFA9Uye3vg/viewform" target="_blank" rel="noopener">Did this help?</a>
+      <a href="why-it-works.html">Why it works</a>
       <a href="disclaimer.html">Disclaimer</a>
       <a href="faq.html">FAQ</a>
-    <span class="footer-copy">&copy; 2026 Count 2 Calm</span>
+    <span class="footer-copy">&copy; 2026 Count&nbsp;2&nbsp;Calm</span>
   </div>
 </footer>
 

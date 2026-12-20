@@ -26,7 +26,7 @@
   <meta name="twitter:title" content="Count 2 Calm">
   <meta name="twitter:description" content="Breathe in rhythm. Count in a new language. A simple, free tool to quiet your mind anywhere.">
   <meta name="twitter:image" content="https://count2calm.com/assets/og-image.png">
-<title>Count 2 Calm</title>
+<title>Count 2 Calm | Breathe and Count in a New Language</title>
 <link rel="preload" href="assets/fonts/poppins-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/fonts/poppins-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -53,7 +53,7 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
 .nav-links a:hover{color:white;border-color:rgba(255,255,255,0.65);background:rgba(255,255,255,0.08);}
 .nav-links a.active{background:white;color:#0a6acb;border-color:white;font-weight:600;text-shadow:none;}
 
-.hero{text-align:center;padding:3.5rem 2rem 0;flex-shrink:0}
+.hero{text-align:center;padding:3rem 2rem 0;flex-shrink:0}
 .hero h1{font-family:'Poppins','Poppins Fallback',sans-serif;font-weight:600;font-size:clamp(1.6rem,3.5vw,2.2rem);line-height:1.15;margin-bottom:1rem;letter-spacing:-0.02em}
 .hero p{font-weight:400;font-size:1.125rem;color:rgba(255,255,255,0.92);margin-bottom:0.5rem}
 .hero p:last-of-type{font-weight:300;font-size:0.95rem;color:rgba(255,255,255,0.92);margin-bottom:0;}
@@ -115,12 +115,12 @@ nav{display:flex;align-items:center;justify-content:space-between;padding:1.2rem
 }
 .t-idle-wrap{display:flex;flex-direction:column;align-items:center;gap:0.35rem}
 .t-idle{font-size:1rem;font-weight:400;color:#fff;letter-spacing:0.06em}
-.t-tap-hint{font-size:0.75rem;font-weight:400;color:rgba(255,255,255,0.92);letter-spacing:0.1em}
+.t-tap-hint{font-size:0.875rem;font-weight:400;color:rgba(255,255,255,0.92);letter-spacing:0.1em}
 .t-phase{font-size:0.8rem;font-weight:600;letter-spacing:0.2em;text-transform:uppercase;color:#fff;margin-bottom:5px}
 .t-word{font-size:1.75rem;font-weight:500;color:#fff;line-height:1}
 .t-phon{font-size:0.85rem;font-weight:400;color:#fff;margin-top:5px}
 .t-num{font-size:0.8rem;font-weight:500;color:#fff;margin-top:3px;letter-spacing:0.05em}
-.t-lang{font-size:0.72rem;font-weight:400;color:rgba(255,255,255,0.92);margin-top:8px;letter-spacing:0.08em;text-transform:uppercase}
+.t-lang{font-size:0.875rem;font-weight:400;color:rgba(255,255,255,0.92);margin-top:8px;letter-spacing:0.08em;text-transform:uppercase}
 
 
 .pace-toggle{
@@ -207,6 +207,7 @@ footer{
 .nb{display:inline-block;}
 body{text-wrap:pretty;}
 h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,.faq-q,.mem-title,.mem-desc,.when-item-text strong,.when-item-text span,.phase-text span,.hack-body span{text-wrap:balance;}
+@media(max-width:480px){.pill{min-height:40px;padding-top:0;padding-bottom:0;}.pace-opt{min-height:40px;padding-top:0;padding-bottom:0;}}
 @media(max-width:360px){.pill{padding:0.32rem 0.6rem;font-size:0.76rem;}.pill-row{gap:0.28rem;}}
 @media(max-width:340px){nav{padding:0.6rem 0.5rem;}.nav-logo{font-size:0.8rem;}.nav-links{gap:0;}.nav-links a{font-size:0.66rem;padding:0.28rem 0.35rem;}}
 </style>
@@ -216,7 +217,7 @@ h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,
     "@type": "WebApplication",
     "name": "Count 2 Calm",
     "url": "https://count2calm.com",
-    "description": "A free browser-based breathing tool that combines box breathing with counting in a new language to reduce stress and quiet the mind.",
+    "description": "A free browser-based breathing tool that pairs slow breathing with counting in a new language to reduce stress and quiet the mind.",
     "applicationCategory": "HealthApplication",
     "operatingSystem": "Any",
     "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
@@ -247,7 +248,7 @@ h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,
 <body>
 
 <nav>
-  <a class="nav-logo" href="index.html">Count 2 Calm</a>
+  <a class="nav-logo" href="index.html">Count&nbsp;2&nbsp;Calm</a>
   <ul class="nav-links">
     <li><a href="how-it-works.html">How it works</a></li>
     <li><a href="languages.html">Languages</a></li>
@@ -311,7 +312,7 @@ h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,
   </div>
 
   <div style="text-align:center;padding:1rem 2rem 0.25rem;font-size:0.95rem;font-weight:400;color:rgba(255,255,255,0.92);" id="orbStateText">Tap the orb and breathe with the words.</div>
-  <div style="display:flex;flex-wrap:wrap;justify-content:center;gap:0.6rem;padding:0.5rem 1rem 0.6rem;margin-top:1rem;">
+  <div style="display:flex;flex-direction:column;align-items:center;gap:0.55rem;padding:0.4rem 1rem 0.6rem;margin-top:0.5rem;">
     <div class="pace-toggle" role="group" aria-label="Breathing pattern">
       <button class="pace-opt active" id="patBox" aria-pressed="true">Box</button>
       <button class="pace-opt" id="patLong" aria-pressed="false">Long exhale</button>
@@ -333,9 +334,10 @@ h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,
 <footer>
   <div class="footer-right">
       <a href="https://docs.google.com/forms/d/e/1FAIpQLScY1_GPv4JdL39nQ1znE_37sAYoED8TFMMrX4BvBFA9Uye3vg/viewform" target="_blank" rel="noopener">Did this help?</a>
+      <a href="why-it-works.html">Why it works</a>
       <a href="disclaimer.html">Disclaimer</a>
       <a href="faq.html">FAQ</a>
-    <span class="footer-copy">&copy; 2026 Count 2 Calm</span>
+    <span class="footer-copy">&copy; 2026 Count&nbsp;2&nbsp;Calm</span>
   </div>
 </footer>
 
@@ -454,7 +456,7 @@ function setPattern(p){
     btn.classList.toggle('active',k===p);
     btn.setAttribute('aria-pressed',k===p?'true':'false');
   });
-  // Pace only applies to box; keep its space so nothing below moves
+  // Pace only applies to box; the row keeps its space so nothing on screen shifts
   document.getElementById('paceRow').style.visibility=p==='long'?'hidden':'visible';
   if(running&&paused)resetToIdle();
   else if(!running)showIdle();
@@ -589,6 +591,8 @@ if(activePill){
 }
 
 startIdle();
+// A link with ?pattern=long opens straight into long exhale
+if(new URLSearchParams(location.search).get('pattern')==='long')setPattern('long');
 </script>
 </body>
 </html>

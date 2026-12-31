@@ -337,6 +337,7 @@ h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,
       <a href="why-it-works.html">Why it works</a>
       <a href="disclaimer.html">Disclaimer</a>
       <a href="faq.html">FAQ</a>
+      <a href="press.html">Press</a>
     <span class="footer-copy">&copy; 2026 Count&nbsp;2&nbsp;Calm</span>
   </div>
 </footer>
@@ -351,10 +352,10 @@ const LANGUAGES={
   mandarin: [['yī','ee',1],['èr','ar',2],['sān','sahn',3],['sì','suh',4],['wǔ','woo',5],['liù','lee-oh',6]],
   norwegian:[['én','ehn',1],['to','too',2],['tre','tray',3],['fire','fee-reh',4],['fem','fehm',5],['seks','sehks',6]],
 };
-// Box: in, hold, out, hold at the chosen pace. Long exhale: in for 4, out for 6, no holds.
+// Box: in, hold, out, hold at the chosen pace. Long exhale: in for 4, out for 6, no holds, each count 1.2s (12s per breath).
 let pattern='box',pace=4;
 function buildPhases(){
-  if(pattern==='long')return[{n:'INHALE',d:4000},{n:'EXHALE',d:6000}];
+  if(pattern==='long')return[{n:'INHALE',d:4800,c:4},{n:'EXHALE',d:7200,c:6}];
   return['INHALE','HOLD','EXHALE','HOLD'].map(n=>({n:n,d:pace*1000}));
 }
 let PHASES=buildPhases();
@@ -419,7 +420,7 @@ function tick(ts){
   const pos=(acc+(ts-t0))%cycleMs;
   let ps=0,pi=0;
   for(let i=0;i<PHASES.length;i++){if(pos<ps+PHASES[i].d){pi=i;break;}ps+=PHASES[i].d;}
-  const beatsPerPhase=PHASES[pi].d/1000;
+  const beatsPerPhase=PHASES[pi].c||PHASES[pi].d/1000;
   const raw=(pos-ps)/PHASES[pi].d;
   const prog=ease(raw);
   const beat=Math.min(Math.floor(raw*beatsPerPhase),beatsPerPhase-1);

@@ -12,11 +12,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description" content="A breathing practice that counts in a new language. Explore the languages and find the one that works for you. When thoughts won't slow down, the right language helps.">
-  <link rel="canonical" href="https://count2calm.com/languages.html">
+  <link rel="canonical" href="https://count2calm.com/languages">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
   <!-- Open Graph -->
   <meta property="og:type" content="website">
-  <meta property="og:url" content="https://count2calm.com/languages.html">
+  <meta property="og:url" content="https://count2calm.com/languages">
   <meta property="og:title" content="Languages | Count 2 Calm">
   <meta property="og:description" content="A breathing practice that counts in a new language. Explore the languages and find the one that works for you. When thoughts won't slow down, the right language helps.">
   <meta property="og:image" content="https://count2calm.com/assets/og-image.png">
@@ -746,7 +746,7 @@ const ORB_MIN = 176, ORB_MAX = 252;
 // Box: in, hold, out, hold at the chosen pace. Long exhale: in for 4, out for 6, no holds.
 let pattern = 'box';
 function buildPhases() {
-  if (pattern === 'long') return [{n:'INHALE',d:4000},{n:'EXHALE',d:6000}];
+  if (pattern === 'long') return [{n:'INHALE',d:4800,c:4},{n:'EXHALE',d:7200,c:6}];
   return ['INHALE','HOLD','EXHALE','HOLD'].map(n => ({n:n, d:activeCount*1000}));
 }
 function idleText() {
@@ -1013,7 +1013,7 @@ function orbTick(ts) {
   }
   const raw = (pos - ps) / PHASES[pi].d;
   const prog = ease(raw);
-  const beats = PHASES[pi].d / 1000;
+  const beats = PHASES[pi].c || PHASES[pi].d / 1000;
   const beat = Math.min(Math.floor(raw * beats), beats - 1);
   const L = ALL[activeKey];
   const w = L && L.words[beat] ? L.words[beat] : ['', ''];
@@ -1216,6 +1216,7 @@ if (new URLSearchParams(location.search).get('pattern') === 'long') selPattern('
       <a href="why-it-works.html">Why it works</a>
       <a href="disclaimer.html">Disclaimer</a>
       <a href="faq.html">FAQ</a>
+      <a href="press.html">Press</a>
     <span class="footer-copy">&copy; 2026 Count&nbsp;2&nbsp;Calm</span>
   </div>
 </footer>

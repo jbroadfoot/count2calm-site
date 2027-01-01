@@ -374,6 +374,13 @@ h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,
 .next-step .next-btn:hover{background:#0858a8}
 .next-step .next-btn:focus-visible{outline:2px solid #0a6acb;outline-offset:3px}
 @media(max-width:560px){.next-step{flex-direction:column;align-items:stretch;gap:0.9rem;padding:1.25rem}.next-step .next-btn{width:100%;padding:0.8rem 1rem}}
+
+/* SHARED FOOTER: same look on every page */
+footer{line-height:normal;border-top:1px solid rgba(255,255,255,0.12);padding:1.8rem 3rem;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0.75rem}
+.footer-right{display:flex;align-items:center;gap:1.5rem;flex-wrap:wrap}
+.footer-right a,.footer-copy{font-size:0.875rem;font-weight:400;color:rgba(255,255,255,0.92);text-decoration:none}
+.footer-right a:hover{color:#fff}
+@media(max-width:480px){footer{padding:1.2rem 1rem;flex-direction:column;align-items:flex-start;gap:0.6rem}.footer-right{gap:1rem}}
 </style>
 </head>
 <body>
@@ -414,7 +421,7 @@ h1,h2,h3,.hero p,.close-quote,.close-sub,#orbStateText,#langStateText,.decision,
 
   <div class="section">
     <h2>Screenshots</h2>
-    <p>Free to use with coverage of Count&nbsp;2&nbsp;Calm.</p>
+    <p>Free to use in coverage of Count&nbsp;2&nbsp;Calm.</p>
     <div class="shots">
       <div class="shot"><img src="assets/press/count2calm-home.png" alt="Count 2 Calm home screen with language choices and the breathing orb" width="780" height="1688" loading="lazy"><span>Home</span><a href="assets/press/count2calm-home.png" download>Download</a></div>
       <div class="shot"><img src="assets/press/count2calm-breathing.png" alt="The breathing orb mid breath, counting tre in Norwegian" width="780" height="1688" loading="lazy"><span>Breathing</span><a href="assets/press/count2calm-breathing.png" download>Download</a></div>
@@ -451,7 +458,6 @@ document.getElementById('copyBlurb').addEventListener('click',function(){
 </script>
 
 <footer>
-  <span class="footer-tagline">Count your way to calm</span>
   <div class="footer-right">
     <a href="https://docs.google.com/forms/d/e/1FAIpQLScY1_GPv4JdL39nQ1znE_37sAYoED8TFMMrX4BvBFA9Uye3vg/viewform" target="_blank" rel="noopener">Did this help?</a>
     <a href="why-it-works.html">Why it works</a>
